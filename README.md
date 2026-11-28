@@ -35,35 +35,35 @@
 ## 🏃‍ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#87](https://github.com/borconi/openzeekr/pull/87) in [borconi/openzeekr](https://github.com/borconi/openzeekr)
+1. 💪 Opened PR [#33](https://github.com/calvinbui/home-assistant-solplanet/pull/33) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
 
 
 
 
-2. 🚀 Published release [v2.1.0](https://github.com/calvinbui/home-assistant-solplanet/releases/tag/v2.1.0) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
-
-
-
-
-
-
-3. 🎉 Merged PR [#22](https://github.com/calvinbui/home-assistant-solplanet/pull/22) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
+2. 💪 Opened PR [#32](https://github.com/calvinbui/home-assistant-solplanet/pull/32) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
 
 
 
 
 
 
-
-
-4. 🎉 Merged PR [#21](https://github.com/calvinbui/home-assistant-solplanet/pull/21) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
-
+3. 💪 Opened PR [#31](https://github.com/calvinbui/home-assistant-solplanet/pull/31) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
 
 
 
 
 
-5. 💪 Opened PR [#22](https://github.com/calvinbui/home-assistant-solplanet/pull/22) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
+
+
+
+4. 💪 Opened PR [#30](https://github.com/calvinbui/home-assistant-solplanet/pull/30) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
+
+
+
+
+
+
+5. 💪 Opened PR [#29](https://github.com/calvinbui/home-assistant-solplanet/pull/29) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
 
 
 
