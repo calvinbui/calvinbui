@@ -35,35 +35,35 @@
 ## 🏃‍ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#33](https://github.com/calvinbui/home-assistant-solplanet/pull/33) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
+1. 💪 Opened PR [#38](https://github.com/calvinbui/home-assistant-solplanet/pull/38) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
 
 
 
 
-2. 💪 Opened PR [#32](https://github.com/calvinbui/home-assistant-solplanet/pull/32) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
-
-
-
-
-
-
-3. 💪 Opened PR [#31](https://github.com/calvinbui/home-assistant-solplanet/pull/31) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
+2. 💪 Opened PR [#37](https://github.com/calvinbui/home-assistant-solplanet/pull/37) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
 
 
 
 
 
 
-
-
-4. 💪 Opened PR [#30](https://github.com/calvinbui/home-assistant-solplanet/pull/30) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
-
+3. 💪 Opened PR [#36](https://github.com/calvinbui/home-assistant-solplanet/pull/36) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
 
 
 
 
 
-5. 💪 Opened PR [#29](https://github.com/calvinbui/home-assistant-solplanet/pull/29) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
+
+
+
+4. 🎉 Merged PR [#35](https://github.com/calvinbui/home-assistant-solplanet/pull/35) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
+
+
+
+
+
+
+5. 🎉 Merged PR [#34](https://github.com/calvinbui/home-assistant-solplanet/pull/34) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
 
 
 
