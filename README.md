@@ -24,11 +24,11 @@
 
 
 <!-- BLOG-POST-LIST:START -->
+- Dec 1, 2026 - [Testing NBN 2000 Hyperfast](https://calvin.me/testing-nbn-2000-hyperfast/)
 - Nov 9, 2026 - [New Zeekr 7X Sideloading Method](https://calvin.me/zeekr-7x-sideloading-apps-new-method/)
 - Oct 29, 2026 - [EV Tier List](https://calvin.me/ev-tier-list/)
 - Sep 29, 2026 - [Garage Wall-Mounted Rack](https://calvin.me/garage-wall-mounted-rack/)
 - Aug 30, 2026 - [Garage Wall Shelving](https://calvin.me/garage-wall-shelving/)
-- Jul 29, 2026 - [Sideloading Any Android App on the Zeekr 7X](https://calvin.me/zeekr-7x-sideloading-apps/)
 
 <!-- BLOG-POST-LIST:END -->
 
