@@ -35,35 +35,35 @@
 ## 🏃‍ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#45](https://github.com/calvinbui/home-assistant-solplanet/pull/45) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
+1. 🗣 Commented on [#42](https://github.com/calvinbui/home-assistant-solplanet/issues/42#issuecomment-7345912079) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
 
 
 
 
-2. 💪 Opened PR [#44](https://github.com/calvinbui/home-assistant-solplanet/pull/44) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
-
-
-
-
-
-
-3. 🗣 Commented on [#42](https://github.com/calvinbui/home-assistant-solplanet/issues/42#issuecomment-7308835236) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
+2. 🚀 Published release [v3.0.0-rc2](https://github.com/calvinbui/home-assistant-solplanet/releases/tag/v3.0.0-rc2) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
 
 
 
 
 
 
-
-
-4. 🗣 Commented on [#41](https://github.com/calvinbui/home-assistant-solplanet/pull/41#issuecomment-7276554469) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
-
+3. 🎉 Merged PR [#46](https://github.com/calvinbui/home-assistant-solplanet/pull/46) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
 
 
 
 
 
-5. 🗣 Commented on [#41](https://github.com/calvinbui/home-assistant-solplanet/pull/41#issuecomment-7275985863) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
+
+
+
+4. 🎉 Merged PR [#44](https://github.com/calvinbui/home-assistant-solplanet/pull/44) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
+
+
+
+
+
+
+5. 🗣 Commented on [#43](https://github.com/calvinbui/home-assistant-solplanet/pull/43#issuecomment-7343227371) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
 
 
 
