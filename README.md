@@ -35,35 +35,35 @@
 ## 🏃‍ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#52](https://github.com/calvinbui/home-assistant-solplanet/pull/52) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
+1. 🗣 Commented on [#50](https://github.com/calvinbui/home-assistant-solplanet/issues/50#issuecomment-8095770854) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
 
 
 
 
-2. ℹ️ Labeled issue [#477](https://github.com/MorpheApp/MicroG-RE/issues/477) in [MorpheApp/MicroG-RE](https://github.com/MorpheApp/MicroG-RE)
-
-
-
-
-
-
-3. ❗ Opened issue [#477](https://github.com/MorpheApp/MicroG-RE/issues/477) in [MorpheApp/MicroG-RE](https://github.com/MorpheApp/MicroG-RE)
+2. 🗣 Commented on [#49](https://github.com/calvinbui/home-assistant-solplanet/pull/49#issuecomment-8095765253) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
 
 
 
 
 
 
-
-
-4. 🗣 Commented on [#49](https://github.com/calvinbui/home-assistant-solplanet/pull/49#issuecomment-8093051004) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
-
+3. 🚀 Published release [v3.0.0-rc3](https://github.com/calvinbui/home-assistant-solplanet/releases/tag/v3.0.0-rc3) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
 
 
 
 
 
-5. 🗣 Commented on [#51](https://github.com/calvinbui/home-assistant-solplanet/issues/51#issuecomment-8092869933) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
+
+
+
+4. 🗣 Commented on [#49](https://github.com/calvinbui/home-assistant-solplanet/pull/49#issuecomment-8095185771) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
+
+
+
+
+
+
+5. 🔒 Closed issue [#50](https://github.com/calvinbui/home-assistant-solplanet/issues/50) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
 
 
 
