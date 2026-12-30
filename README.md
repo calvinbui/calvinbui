@@ -35,35 +35,35 @@
 ## 🏃‍ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#138](https://github.com/dts88/zeekr-shortcut-car/issues/138#issuecomment-8147628051) in [dts88/zeekr-shortcut-car](https://github.com/dts88/zeekr-shortcut-car)
+1. 🎉 Merged PR [#57](https://github.com/calvinbui/home-assistant-solplanet/pull/57) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
 
 
 
 
-2. 🗣 Commented on [#50](https://github.com/calvinbui/home-assistant-solplanet/issues/50#issuecomment-8095770854) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
-
-
-
-
-
-
-3. 🗣 Commented on [#49](https://github.com/calvinbui/home-assistant-solplanet/pull/49#issuecomment-8095765253) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
+2. 🎉 Merged PR [#56](https://github.com/calvinbui/home-assistant-solplanet/pull/56) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
 
 
 
 
 
 
-
-
-4. 🚀 Published release [v3.0.0-rc3](https://github.com/calvinbui/home-assistant-solplanet/releases/tag/v3.0.0-rc3) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
-
+3. 🔒 Closed issue [#53](https://github.com/calvinbui/home-assistant-solplanet/issues/53) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
 
 
 
 
 
-5. 🗣 Commented on [#49](https://github.com/calvinbui/home-assistant-solplanet/pull/49#issuecomment-8095185771) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
+
+
+
+4. 🎉 Merged PR [#55](https://github.com/calvinbui/home-assistant-solplanet/pull/55) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
+
+
+
+
+
+
+5. ❌ Closed PR [#54](https://github.com/calvinbui/home-assistant-solplanet/pull/54) in [calvinbui/home-assistant-solplanet](https://github.com/calvinbui/home-assistant-solplanet)
 
 
 
